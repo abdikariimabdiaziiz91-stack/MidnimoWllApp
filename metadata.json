@@ -1,0 +1,6 @@
+{
+  "name": "MidnimoWllApp",
+  "description": "MidnimoWllApp is a Somali-first global communication platform for private messaging, voice notes, HD audio and video calls, groups, channels, and online meetings.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
